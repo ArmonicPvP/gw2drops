@@ -1,0 +1,44 @@
+name: Bug report
+description: Report an unexpected result, crash, or problem using gw2drops.
+labels: [bug, triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. Reports here are public. Remove account names, tokens, and other personal data from examples. Please keep raw captures and session exports off public issues.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Collector and in-game window
+        - Website
+        - Public statistics API
+        - Download or update
+        - Other or unknown
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe the result you saw and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the page, action, or in-game event and whether it happens every time.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and environment
+      description: For collector reports, include its release, loader (arcdps, Nexus, or standalone), and OS. For website reports, include your browser. For API reports, include the method, path, and status code.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or error messages
+      description: Optional. Share a cropped screenshot or a short, redacted error message if useful.

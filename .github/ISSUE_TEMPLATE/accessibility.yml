@@ -1,0 +1,21 @@
+name: Accessibility report
+description: Report a barrier that makes the site or collector hard to use.
+labels: [accessibility, triage]
+body:
+  - type: textarea
+    id: barrier
+    attributes:
+      label: What got in your way?
+      description: Tell us the page or in-game screen, what you were trying to do, and where you got stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps or example
+      description: If you can, share the steps that made the barrier appear. Reports are public, so remove personal data from any examples.
+  - type: textarea
+    id: setup
+    attributes:
+      label: Browser, device, or assistive technology
+      description: Optional. Share whatever helps us reproduce the barrier, such as your browser, browser zoom, keyboard, or screen reader.
