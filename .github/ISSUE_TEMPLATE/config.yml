@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help and questions
+    url: https://discord.gg/ku3jxx48Vh
+    about: Ask for help with installation, linking, or using gw2drops.
+  - name: Report a security vulnerability privately
+    url: https://github.com/ArmonicPvP/gw2drops/security/advisories/new
+    about: Send security vulnerabilities privately to the maintainers.

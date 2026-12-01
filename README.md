@@ -38,9 +38,15 @@ delete the DLL. Your recordings stay on your PC in `%LOCALAPPDATA%\gw2drops`.
 
 ## Help
 
-Join the [Discord](https://discord.gg/ku3jxx48Vh).
+See the [getting started guide](docs/getting-started.md), ask for help on
+[Discord](https://discord.gg/ku3jxx48Vh), or [report a problem](https://github.com/ArmonicPvP/gw2drops/issues/new/choose).
 
 You must be 18 or older to create a gw2drops.com account.
+
+## Public statistics API
+
+Read the [quick start](docs/public-api.md), browse the [live reference](https://gw2drops.com/api),
+or download the [OpenAPI document](https://gw2drops.com/api/openapi.json).
 
 ## Legal
 
